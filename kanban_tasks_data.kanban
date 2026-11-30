@@ -1,0 +1,142 @@
+{
+	"categories": [
+		{
+			"uuid": "d7eec21d-bff8-4a74-a2f0-b5c183337dfe",
+			"title": "Gameplay",
+			"color": "63befb"
+		},
+		{
+			"uuid": "4d096707-4085-4dda-930c-197d016c00c7",
+			"title": "Dev Tool",
+			"color": "e7873c"
+		},
+		{
+			"uuid": "b387926a-9bc2-4530-84ac-7f2a77eb51f9",
+			"title": "Bugs",
+			"color": "f65738"
+		},
+		{
+			"uuid": "2a4f5820-9594-47fb-8e96-b95153bfc2bf",
+			"title": "Polish",
+			"color": "c46ef8"
+		},
+		{
+			"uuid": "960e1227-ed98-4446-900d-158bb453c5f7",
+			"title": "Playtesting Feedback",
+			"color": "69e836"
+		},
+		{
+			"uuid": "b38dfdd7-c810-470a-a4a8-5fea65ae8f77",
+			"title": "Note",
+			"color": "eafb43"
+		},
+		{
+			"uuid": "e4504c36-30ac-488a-bc61-7614e79cfe09",
+			"title": "Date",
+			"color": "ffffff"
+		},
+		{
+			"uuid": "b035833b-9ae9-49e8-8104-6cac5071bb89",
+			"title": "SubCategory",
+			"color": "b7f8db"
+		},
+		{
+			"uuid": "fcd76c34-7455-406a-b504-ac5c0ed9193e",
+			"title": "Other",
+			"color": "2389cc"
+		}
+	],
+	"stages": [
+		{
+			"uuid": "a549cb8e-33c4-4150-ac7e-0bccba3425e2",
+			"title": "Ideas for later",
+			"tasks": []
+		},
+		{
+			"uuid": "08c0258f-53c0-47de-b29f-f2fb2cb07369",
+			"title": "📋 Todo",
+			"tasks": [
+				"f2616c12-0e06-4d8e-9c15-494bb96260b3",
+				"8b77ecd8-be18-4410-b8fa-8328ca752639",
+				"feebaa5c-c7fb-49d4-87a0-0fd03ec9cf40",
+				"9c7ea56e-98c4-455b-b9c0-c5de10b9ed87"
+			]
+		},
+		{
+			"uuid": "d5c8ccba-8494-498a-9fdf-2eef6f6c4c3f",
+			"title": "✅ Completed",
+			"tasks": []
+		},
+		{
+			"uuid": "8a4eae89-e56b-4b0f-9fec-20eabbb32b0e",
+			"title": "Notes",
+			"tasks": [
+				"0fba11df-7780-484b-827b-b8870022143c",
+				"cce5c2fc-2b14-44a3-afa5-4e9cf1dc023c"
+			]
+		}
+	],
+	"tasks": [
+		{
+			"uuid": "8b77ecd8-be18-4410-b8fa-8328ca752639",
+			"title": "Delete the example task and this one",
+			"description": "",
+			"category": "fcd76c34-7455-406a-b504-ac5c0ed9193e",
+			"steps": []
+		},
+		{
+			"uuid": "0fba11df-7780-484b-827b-b8870022143c",
+			"title": "Project Infos",
+			"description": "Project started on:\nxx/xx/20xx",
+			"category": "b38dfdd7-c810-470a-a4a8-5fea65ae8f77",
+			"steps": []
+		},
+		{
+			"uuid": "cce5c2fc-2b14-44a3-afa5-4e9cf1dc023c",
+			"title": "CREDITS",
+			"description": "",
+			"category": "b38dfdd7-c810-470a-a4a8-5fea65ae8f77",
+			"steps": []
+		},
+		{
+			"uuid": "feebaa5c-c7fb-49d4-87a0-0fd03ec9cf40",
+			"title": "________________________________________",
+			"description": "",
+			"category": "b035833b-9ae9-49e8-8104-6cac5071bb89",
+			"steps": []
+		},
+		{
+			"uuid": "f2616c12-0e06-4d8e-9c15-494bb96260b3",
+			"title": "----|  In Progress  |----",
+			"description": "",
+			"category": "b035833b-9ae9-49e8-8104-6cac5071bb89",
+			"steps": []
+		},
+		{
+			"uuid": "9c7ea56e-98c4-455b-b9c0-c5de10b9ed87",
+			"title": "Example task",
+			"description": "",
+			"category": "fcd76c34-7455-406a-b504-ac5c0ed9193e",
+			"steps": [
+				{
+					"details": "Date Limite: 17/05/2025",
+					"done": false
+				}
+			]
+		}
+	],
+	"layout": {
+		"columns": [
+			[
+				"a549cb8e-33c4-4150-ac7e-0bccba3425e2",
+				"8a4eae89-e56b-4b0f-9fec-20eabbb32b0e"
+			],
+			[
+				"08c0258f-53c0-47de-b29f-f2fb2cb07369"
+			],
+			[
+				"d5c8ccba-8494-498a-9fdf-2eef6f6c4c3f"
+			]
+		]
+	}
+}
