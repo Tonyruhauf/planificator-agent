@@ -22,9 +22,11 @@ config/icon="res://icon.png"
 
 [autoload]
 
+SaveSystem="*uid://dsuvnn6nafjof"
 SignalBus="*res://scripts/autoloads/SignalBus.gd"
 Toolbox="*res://scripts/autoloads/Toolbox.gd"
 SceneTransitioner="*res://modules/SceneTransitioner/autoloads/SceneTransitioner.gd"
+AppDatabase="*uid://xsomtxx534uw"
 
 [display]
 

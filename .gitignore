@@ -1,3 +1,6 @@
+# Project ignores
+API_KEYS.gd
+
 # Godot 4+ specific ignores
 .godot/
 /android/

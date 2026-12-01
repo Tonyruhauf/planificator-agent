@@ -2,7 +2,7 @@
 	"categories": [
 		{
 			"uuid": "d7eec21d-bff8-4a74-a2f0-b5c183337dfe",
-			"title": "Gameplay",
+			"title": "Task",
 			"color": "63befb"
 		},
 		{
@@ -12,7 +12,7 @@
 		},
 		{
 			"uuid": "b387926a-9bc2-4530-84ac-7f2a77eb51f9",
-			"title": "Bugs",
+			"title": "Issues",
 			"color": "f65738"
 		},
 		{
@@ -50,28 +50,35 @@
 		{
 			"uuid": "a549cb8e-33c4-4150-ac7e-0bccba3425e2",
 			"title": "Ideas for later",
-			"tasks": []
+			"tasks": [
+				"bf63747d-1014-4b2c-8a04-39972e15f338"
+			]
 		},
 		{
 			"uuid": "08c0258f-53c0-47de-b29f-f2fb2cb07369",
 			"title": "📋 Todo",
 			"tasks": [
 				"f2616c12-0e06-4d8e-9c15-494bb96260b3",
-				"8b77ecd8-be18-4410-b8fa-8328ca752639",
+				"f009375d-96a2-45d9-9854-1e9193cfe34f",
 				"feebaa5c-c7fb-49d4-87a0-0fd03ec9cf40",
-				"9c7ea56e-98c4-455b-b9c0-c5de10b9ed87"
+				"bd959d8f-2d17-4ae5-9ff0-b0d566a432f1"
 			]
 		},
 		{
 			"uuid": "d5c8ccba-8494-498a-9fdf-2eef6f6c4c3f",
 			"title": "✅ Completed",
-			"tasks": []
+			"tasks": [
+				"9e43d2c8-939b-4473-8478-a05081177176",
+				"68cc58ae-a186-4c44-ada5-4487204d2092",
+				"ed9f9443-7913-49a5-9955-85013e316d77"
+			]
 		},
 		{
 			"uuid": "8a4eae89-e56b-4b0f-9fec-20eabbb32b0e",
 			"title": "Notes",
 			"tasks": [
 				"0fba11df-7780-484b-827b-b8870022143c",
+				"8b77ecd8-be18-4410-b8fa-8328ca752639",
 				"cce5c2fc-2b14-44a3-afa5-4e9cf1dc023c"
 			]
 		}
@@ -79,15 +86,15 @@
 	"tasks": [
 		{
 			"uuid": "8b77ecd8-be18-4410-b8fa-8328ca752639",
-			"title": "Delete the example task and this one",
-			"description": "",
-			"category": "fcd76c34-7455-406a-b504-ac5c0ed9193e",
+			"title": "Name Ideas:",
+			"description": "OptimusTime\nProductivtyCoach",
+			"category": "b38dfdd7-c810-470a-a4a8-5fea65ae8f77",
 			"steps": []
 		},
 		{
 			"uuid": "0fba11df-7780-484b-827b-b8870022143c",
 			"title": "Project Infos",
-			"description": "Project started on:\nxx/xx/20xx",
+			"description": "Project started on:\n30/11/2026",
 			"category": "b38dfdd7-c810-470a-a4a8-5fea65ae8f77",
 			"steps": []
 		},
@@ -113,16 +120,46 @@
 			"steps": []
 		},
 		{
-			"uuid": "9c7ea56e-98c4-455b-b9c0-c5de10b9ed87",
-			"title": "Example task",
+			"uuid": "68cc58ae-a186-4c44-ada5-4487204d2092",
+			"title": "Add the LLM",
 			"description": "",
-			"category": "fcd76c34-7455-406a-b504-ac5c0ed9193e",
-			"steps": [
-				{
-					"details": "Date Limite: 17/05/2025",
-					"done": false
-				}
-			]
+			"category": "d7eec21d-bff8-4a74-a2f0-b5c183337dfe",
+			"steps": []
+		},
+		{
+			"uuid": "9e43d2c8-939b-4473-8478-a05081177176",
+			"title": "Separate the key from the github repo (gitignore)",
+			"description": "",
+			"category": "b387926a-9bc2-4530-84ac-7f2a77eb51f9",
+			"steps": []
+		},
+		{
+			"uuid": "bd959d8f-2d17-4ae5-9ff0-b0d566a432f1",
+			"title": "Create the tasks view",
+			"description": "A view that show the today tasks all at once, in a list or smth. NEED TO BE DESIGNED VERY THOROUGHLY.",
+			"category": "d7eec21d-bff8-4a74-a2f0-b5c183337dfe",
+			"steps": []
+		},
+		{
+			"uuid": "bf63747d-1014-4b2c-8a04-39972e15f338",
+			"title": "Calendar view",
+			"description": "",
+			"category": "d7eec21d-bff8-4a74-a2f0-b5c183337dfe",
+			"steps": []
+		},
+		{
+			"uuid": "ed9f9443-7913-49a5-9955-85013e316d77",
+			"title": "30/11/2026",
+			"description": "",
+			"category": "e4504c36-30ac-488a-bc61-7614e79cfe09",
+			"steps": []
+		},
+		{
+			"uuid": "f009375d-96a2-45d9-9854-1e9193cfe34f",
+			"title": "Follow Chatgpt Tasks list",
+			"description": "",
+			"category": "d7eec21d-bff8-4a74-a2f0-b5c183337dfe",
+			"steps": []
 		}
 	],
 	"layout": {
